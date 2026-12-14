@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Sa19_1700_ETF_Ziel.mp4
+DOPPEL=500.000 € mit 67: Welche Sparrate brauchst du
+LOG=KK_Meta_Log_Kohle_Sa19_1700_ETF_Ziel.txt
+CAPTION:
+500.000 € mit 67: Welche Sparrate brauchst du? ↓
+
+Beispielrechnung: benötigte monatliche Sparrate bis Alter 67 (aufgerundet), gleichmäßig verzinst, vor Steuern und Kosten. Start mit 25: 500 € bei 3 %, 301 € bei 5 %, 175 € bei 7 %. Start mit 35: 782 € bei 3 %, 539 € bei 5 %, 365 € bei 7 %. Start mit 45: 1345 € bei 3 %, 1055 € bei 5 %, 820 € bei 7 %.
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung, Einzahlung zu Monatsbeginn).
+
+Speicher dir das. Schick es jemandem, der ein Sparziel hat.
+Welche Rate brauchst du?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+Für 500.000 € bei 5 % brauchst du ab 25 rund 301 €, ab 35 rund 539 €, ab 45 rund 1055 € im Monat. Wie weit bist du von deiner Rate entfernt?

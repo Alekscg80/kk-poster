@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Sa19_1200_Gefaelle_Berlin.mp4
+DOPPEL=Mehr Brutto, aber was bleibt übrig?
+LOG=KK_Meta_Log_Kohle_Sa19_1200_Gefaelle_Berlin.txt
+CAPTION:
+Mehr Brutto, aber was bleibt übrig? ↓
+
+Berlin: Verkäufer/in 2.956 € brutto, ca. 2.030 € netto. Softwareentwickler/in 6.913 € brutto, ca. 4.134 € netto. Brutto +3.957 €, netto +2.104 €: Von jedem Mehr-Euro bleiben ca. 53,2 %.
+
+Brutto = Median Vollzeit laut Entgeltatlas der Bundesagentur für Arbeit (Datenstand 2025), Berufsgruppe. Netto: Eigenrechnung, Steuerklasse I, kinderlos, ohne Kirchensteuer, Tarif und Abgaben 2026. Dein echtes Netto weicht ab.
+
+Quellen: Entgeltatlas BA; Eigenrechnung.
+
+Speicher dir das. Schick es jemandem, der mehr verdienen will.
+Ist das fair?
+
+#gehalt #nettogehalt #finanzen #geldtipps #berlin
+COMMENT:
+Ist das fair verteilt? Von jedem Mehr-Euro bleibt etwas über die Hälfte.

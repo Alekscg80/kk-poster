@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Do17_1700_Abzuege.mp4
+DOPPEL=Wie viel Prozent vom Brutto nimmt dir der Sta
+LOG=KK_Meta_Log_Kohle_Do17_1700_Abzuege.txt
+CAPTION:
+Wie viel Prozent vom Brutto nimmt dir der Staat? ↓
+
+Wie viel Prozent vom Brutto gehen an Steuer und Sozialversicherung? Software Berlin 40,2 %; Industriemech. Stuttgart 39,3 %; Erzieher/in München 37,4 %; Pflege München 37,4 %; Büro Hamburg 36,4 %; Elektro Hamburg 34,8 %; Koch/Köchin Stuttgart 32,9 %; Verkauf Berlin 31,3 %
+
+Brutto = Median Vollzeit laut Entgeltatlas der Bundesagentur für Arbeit (Datenstand 2025), Berufsgruppe. Netto: Eigenrechnung, Steuerklasse I, kinderlos, ohne Kirchensteuer, Tarif und Abgaben 2026. Dein echter Abzug weicht ab.
+
+Quellen: Entgeltatlas BA; Eigenrechnung.
+
+Speicher dir das. Schick es jemandem, der über seine Abzüge staunt.
+Hättest du das gedacht?
+
+#gehalt #nettogehalt #finanzen #geldtipps #steuern
+COMMENT:
+Wie hoch ist dein Abzug vom Brutto, ungefähr? Schreib die Prozent, wenn du magst.

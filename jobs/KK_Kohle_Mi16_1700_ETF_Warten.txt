@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi16_1700_ETF_Warten.mp4
+DOPPEL=200 € im Monat: Was kosten 10 Jahre Warten?
+LOG=KK_Meta_Log_Kohle_Mi16_1700_ETF_Warten.txt
+CAPTION:
+200 € im Monat: Was kosten 10 Jahre Warten? ↓
+
+Beispielrechnung bei 5 % p. a., Sparrate bis Alter 67: Start mit 25 ergibt 333.281 € bei 100.800 € Einzahlung. Start mit 35 ergibt 185.575 € bei 76.800 € Einzahlung. Differenz: 147.706 € Endwert, aber nur 24.000 € mehr Einzahlung.
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung, Einzahlung zu Monatsbeginn).
+
+Speicher dir das. Schick es jemandem, der sagt „Ich fange später an“.
+Wann startest du?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+Zehn Jahre später: 147.706 € weniger Endwert, aber nur 24.000 € weniger eingezahlt (200 €/Monat, 5 %, bis 67). Wann hast du angefangen?

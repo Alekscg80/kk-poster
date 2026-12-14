@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_So20_1200_Staedte_Abstand.mp4
+DOPPEL=4 Städte, 4 Berufspaare: Wo ist der Netto-Abs
+LOG=KK_Meta_Log_Kohle_So20_1200_Staedte_Abstand.txt
+CAPTION:
+4 Städte, 4 Berufspaare: Wo ist der Netto-Abstand am größten? ↓
+
+Netto-Abstand je Stadt: Berlin (Software vs Verkauf) 2.104 €; Stuttgart (Industriemech. vs Koch/Köchin) 1.387 €; Hamburg (Büro vs Elektro) 305 €; München (Erzieher/in vs Pflege) 3 €
+
+Brutto = Median Vollzeit laut Entgeltatlas der Bundesagentur für Arbeit (Datenstand 2025), Berufsgruppe. Netto: Eigenrechnung, Steuerklasse I, kinderlos, ohne Kirchensteuer, Tarif und Abgaben 2026.
+
+Quellen: Entgeltatlas BA; Eigenrechnung.
+
+Speicher dir das. Schick es jemandem aus einer dieser Städte.
+Wo liegst du?
+
+#gehalt #nettogehalt #finanzen #geldtipps #städtevergleich
+COMMENT:
+Welches Paar würdest du als Nächstes vergleichen? Schreib Stadt und zwei Berufe.

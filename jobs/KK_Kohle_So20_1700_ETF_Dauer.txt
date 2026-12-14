@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_So20_1700_ETF_Dauer.mp4
+DOPPEL=200 € im Monat: Wie viel nach 10, 20, 30 oder
+LOG=KK_Meta_Log_Kohle_So20_1700_ETF_Dauer.txt
+CAPTION:
+200 € im Monat: Wie viel nach 10, 20, 30 oder 40 Jahren? ↓
+
+Beispielrechnung bei 5 % p. a., gleichmäßig verzinst, vor Steuern und Kosten: 10 Jahre: 24.000 € eingezahlt, 30.998 € Wert; 20 Jahre: 48.000 € eingezahlt, 81.492 € Wert; 30 Jahre: 72.000 € eingezahlt, 163.740 € Wert; 40 Jahre: 96.000 € eingezahlt, 297.713 € Wert.
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung, Einzahlung zu Monatsbeginn).
+
+Speicher dir das. Schick es jemandem, der noch zögert.
+Wie lange sparst du?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+Nach 40 Jahren: 96.000 € eingezahlt, 297.713 € Wert (200 €/Monat, 5 %). Wie lange sparst du schon?

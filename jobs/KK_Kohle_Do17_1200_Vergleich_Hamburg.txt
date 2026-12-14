@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Do17_1200_Vergleich_Hamburg.mp4
+DOPPEL=Büroassistent/in oder Elektroinstallateur/in 
+LOG=KK_Meta_Log_Kohle_Do17_1200_Vergleich_Hamburg.txt
+CAPTION:
+Büroassistent/in oder Elektroinstallateur/in in Hamburg: Wer hat netto mehr? ↓
+
+Beispielrechnung: Büroassistent/in 4.563 € brutto, ca. 2.904 € netto. Elektroinstallateur/in 3.988 € brutto, ca. 2.599 € netto. Netto-Abstand: 305 €.
+
+Brutto = Median Vollzeit laut Entgeltatlas der Bundesagentur für Arbeit (Datenstand 2025), Berufsgruppe. Netto: Eigenrechnung, Steuerklasse I, kinderlos, ohne Kirchensteuer, Tarif und Abgaben 2026. Dein echtes Netto weicht ab.
+
+Quellen: Entgeltatlas BA; Eigenrechnung.
+
+Speicher dir das. Schick es jemandem aus dem anderen Beruf: Dein Gehalt vs. seins.
+Hättest du das gedacht?
+
+#gehalt #nettogehalt #finanzen #geldtipps #hamburg
+COMMENT:
+Netto ca. 2.904 € gegen 2.599 € in Hamburg. Hättest du das so geschätzt? Schreib deinen Tipp vorher in die Kommentare.

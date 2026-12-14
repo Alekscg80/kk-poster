@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi16_1200_Vergleich_Berlin.mp4
+DOPPEL=Verkäufer/in oder Softwareentwickler/in in Be
+LOG=KK_Meta_Log_Kohle_Mi16_1200_Vergleich_Berlin.txt
+CAPTION:
+Verkäufer/in oder Softwareentwickler/in in Berlin: Wer hat netto mehr? ↓
+
+Beispielrechnung: Verkäufer/in 2.956 € brutto, ca. 2.030 € netto. Softwareentwickler/in 6.913 € brutto, ca. 4.134 € netto. Netto-Abstand: 2.104 €.
+
+Brutto = Median Vollzeit laut Entgeltatlas der Bundesagentur für Arbeit (Datenstand 2025), Berufsgruppe. Netto: Eigenrechnung, Steuerklasse I, kinderlos, ohne Kirchensteuer, Tarif und Abgaben 2026. Dein echtes Netto weicht ab.
+
+Quellen: Entgeltatlas BA; Eigenrechnung.
+
+Speicher dir das. Schick es jemandem aus dem anderen Beruf: Dein Gehalt vs. seins.
+Ist das fair verteilt?
+
+#gehalt #nettogehalt #finanzen #geldtipps #berlin
+COMMENT:
+Netto ca. 2.030 € gegen 4.134 € in Berlin. Ist dieser Abstand fair, und was würdest du ändern?

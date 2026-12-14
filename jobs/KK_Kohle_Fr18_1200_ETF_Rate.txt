@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Fr18_1200_ETF_Rate.mp4
+DOPPEL=Start mit 30: Was machen 100, 200 oder 300 € 
+LOG=KK_Meta_Log_Kohle_Fr18_1200_ETF_Rate.txt
+CAPTION:
+Start mit 30: Was machen 100, 200 oder 300 € im Monat? ↓
+
+Beispielrechnung: Sparrate bis Alter 67, gleichmäßig verzinst, vor Steuern und Kosten. 100 € im Monat: : 80.694 € bei 3 %, : 125.232 € bei 5 %, : 199.625 € bei 7 %. 200 € im Monat: : 161.387 € bei 3 %, : 250.464 € bei 5 %, : 399.250 € bei 7 %. 300 € im Monat: : 242.081 € bei 3 %, : 375.696 € bei 5 %, : 598.874 € bei 7 %.
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung, Einzahlung zu Monatsbeginn).
+
+Speicher dir das. Schick es jemandem, der noch nicht angefangen hat.
+Welche Rate wäre dein Anfang?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+Start mit 30, 5 % p. a.: 100 € ergeben 125.232 €, 300 € ergeben 375.696 €. Welche Rate würdest du wählen, und warum?

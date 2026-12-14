@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Fr18_1700_Vergleich_Stuttgart.mp4
+DOPPEL=Koch/Köchin oder Industriemechaniker/in in St
+LOG=KK_Meta_Log_Kohle_Fr18_1700_Vergleich_Stuttgart.txt
+CAPTION:
+Koch/Köchin oder Industriemechaniker/in in Stuttgart: Wer hat netto mehr? ↓
+
+Beispielrechnung: Koch/Köchin 3.365 € brutto, ca. 2.259 € netto. Industriemechaniker/in 6.008 € brutto, ca. 3.646 € netto. Netto-Abstand: 1.387 €.
+
+Brutto = Median Vollzeit laut Entgeltatlas der Bundesagentur für Arbeit (Datenstand 2025), Berufsgruppe. Netto: Eigenrechnung, Steuerklasse I, kinderlos, ohne Kirchensteuer, Tarif und Abgaben 2026. Dein echtes Netto weicht ab.
+
+Quellen: Entgeltatlas BA; Eigenrechnung.
+
+Speicher dir das. Schick es jemandem aus dem anderen Beruf: Dein Gehalt vs. seins.
+Verdienst du mehr oder weniger?
+
+#gehalt #nettogehalt #finanzen #geldtipps #stuttgart
+COMMENT:
+Netto ca. 2.259 € gegen 3.646 € in Stuttgart. Wo liegst du, über oder unter diesen Werten?

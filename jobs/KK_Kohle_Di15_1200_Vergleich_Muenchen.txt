@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Di15_1200_Vergleich_Muenchen.mp4
+DOPPEL=Erzieher/in oder Pflegefachkraft in München: 
+LOG=KK_Meta_Log_Kohle_Di15_1200_Vergleich_Muenchen.txt
+CAPTION:
+Erzieher/in oder Pflegefachkraft in München: Wer hat netto mehr? ↓
+
+Beispielrechnung: Erzieher/in 4.999 € brutto, ca. 3.130 € netto. Pflegefachkraft 4.994 € brutto, ca. 3.127 € netto. Netto-Abstand: 3 €.
+
+Brutto = Median Vollzeit laut Entgeltatlas der Bundesagentur für Arbeit (Datenstand 2025), Berufsgruppe. Netto: Eigenrechnung, Steuerklasse I, kinderlos, ohne Kirchensteuer, Tarif und Abgaben 2026. Dein echtes Netto weicht ab.
+
+Quellen: Entgeltatlas BA; Eigenrechnung.
+
+Speicher dir das. Schick es jemandem aus dem anderen Beruf: Dein Gehalt vs. seins.
+Reicht das in München?
+
+#gehalt #nettogehalt #finanzen #geldtipps #münchen
+COMMENT:
+Netto ca. 3.130 € gegen 3.127 € in München. Reicht das in München, und welcher Job ist für dich härter?
