@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mo14_ETF_Startalter.mp4
+DOPPEL=200 € im Monat: Was macht der Startzeitpunkt aus
+LOG=KK_Meta_Log_Kohle_Mo14_1700_ETF_Startalter.txt
+CAPTION:
+200 € im Monat: Was macht der Startzeitpunkt aus? ↓
+
+Beispielrechnung: 200 € Sparrate pro Monat bis Alter 67, gleichmäßig verzinst, vor Steuern und Kosten. Start mit 25 (100.800 € eingezahlt): 200.040 € bei 3 %, 333.281 € bei 5 %, 574.288 € bei 7 % pro Jahr. Start mit 35 (76.800 € eingezahlt): 128.045 / 185.575 / 274.450 €. Start mit 45 (52.800 € eingezahlt): 74.474 / 94.897 / 122.027 €.
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung, Einzahlung zu Monatsbeginn).
+
+Speicher dir das. Schick es jemandem, der sagt „Ich fange später an“.
+Wann hast du angefangen?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+Gleiche 200 € im Monat: Mit 25 gestartet sind es bei 5 % rund 333.281 €, mit 35 rund 185.575 €. In welchem Alter hast du angefangen oder wann fängst du an?
