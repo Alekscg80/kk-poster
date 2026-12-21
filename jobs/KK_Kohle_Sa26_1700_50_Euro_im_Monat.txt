@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Sa26_1700_50_Euro_im_Monat.mp4
+DOPPEL=50 € im Monat: Was wird daraus
+LOG=KK_Meta_Log_Kohle_Sa26_1700_50_Euro_im_Monat.txt
+CAPTION:
+50 € im Monat: Was wird daraus? ↓
+
+Beispielrechnung (monatliche Sparrate, Einzahlung zum Monatsbeginn, gleichmäßige Verzinsung, vor Steuern und Kosten): nach 20 Jahren 16.383 € bei 3 %, 20.373 € bei 5 %, 25.520 € bei 7 % (12.000 € eingezahlt). Nach 30 Jahren 29.007 / 40.935 / 58.803 € (18.000 € eingezahlt). Nach 40 Jahren 45.973 / 74.428 / 124.276 € (24.000 € eingezahlt).
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung).
+
+Speicher dir das. Schick es jemandem, der 50 € für zu wenig hält.
+Wann fängst du an?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+50 € im Monat sind nach 30 Jahren bei 5 % rund 40.935 €, bei 18.000 € Einzahlung. Wie viel legst du aktuell im Monat zur Seite?

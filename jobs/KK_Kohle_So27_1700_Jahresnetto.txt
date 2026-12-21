@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_So27_1700_Jahresnetto.mp4
+DOPPEL=42.000 € brutto im Jahr
+LOG=KK_Meta_Log_Kohle_So27_1700_Jahresnetto.txt
+CAPTION:
+42.000 € brutto im Jahr: Was bleibt netto? ↓
+
+Beispielrechnung (12 Monatsgehälter, ohne Sonderzahlungen): 30.000 € brutto = ca. 21.200 € netto im Jahr, 42.000 € = ca. 28.000 €, 54.000 € = ca. 34.500 €, 66.000 € = ca. 40.600 €.
+
+Steuerklasse I, kinderlos, ohne Kirchensteuer, gesetzlich versichert, 2026. Keine Steuer- oder Anlageberatung.
+
+Quelle: Eigenrechnung nach § 32a EStG (Tarif 2026) und Sozialversicherungssätzen 2026 (DRV, GKV-Spitzenverband). Näherung: Online-Rechner weichen je nach Annahme um einige Dutzend Euro ab. Vergleich: Stiftung Warentest nennt für 4.000 € brutto 2.608,25 € netto, unsere Rechnung 2.606 €.
+
+Speicher dir das. Schick es jemandem, der sein Jahresgehalt nur in Brutto kennt.
+Hättest du das gedacht?
+
+#netto #brutto #gehalt #finanzen #geldtipps
+COMMENT:
+Bei 42.000 € brutto im Jahr bleiben ca. 28.000 € netto, also 2.333 € im Monat. Kennst du dein Jahresnetto?

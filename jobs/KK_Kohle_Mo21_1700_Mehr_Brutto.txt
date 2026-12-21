@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mo21_1700_Mehr_Brutto.mp4
+DOPPEL=100 € mehr Brutto: Wie viel kommt netto an
+LOG=KK_Meta_Log_Kohle_Mo21_1700_Mehr_Brutto.txt
+CAPTION:
+100 € mehr Brutto: Wie viel kommt netto an? ↓
+
+Beispielrechnung (Gehaltserhöhung um 100 € brutto im Monat): bei 2.500 € brutto ca. +58 € netto, bei 3.500 € ca. +55 €, bei 4.500 € ca. +52 €, bei 5.500 € ca. +50 €. Je höher das Brutto, desto kleiner der Anteil, der ankommt.
+
+Steuerklasse I, kinderlos, ohne Kirchensteuer, gesetzlich versichert, Tarif und Abgaben 2026. Keine Steuer- oder Anlageberatung.
+
+Quelle: Eigenrechnung nach § 32a EStG (Tarif 2026) und Sozialversicherungssätzen 2026 (DRV, GKV-Spitzenverband). Näherung: Online-Rechner weichen je nach Annahme um einige Dutzend Euro ab. Vergleich: Stiftung Warentest nennt für 4.000 € brutto 2.608,25 € netto, unsere Rechnung 2.606 €.
+
+Speicher dir das. Schick es jemandem, der über eine Gehaltserhöhung verhandelt.
+Wie viel bleibt bei dir?
+
+#netto #brutto #gehalt #finanzen #geldtipps
+COMMENT:
+Bei 3.500 € brutto bleiben von 100 € mehr ca. 55 € netto. Wie hoch war deine letzte Gehaltserhöhung, und wie viel davon ist angekommen?

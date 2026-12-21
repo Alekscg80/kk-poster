@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Di22_1700_Netto_pro_Stunde.mp4
+DOPPEL=Was verdienst du netto pro Stunde
+LOG=KK_Meta_Log_Kohle_Di22_1700_Netto_pro_Stunde.txt
+CAPTION:
+Was verdienst du netto pro Stunde? ↓
+
+Beispielrechnung bei einer 40-Stunden-Woche (ca. 173 Arbeitsstunden im Monat): 2.500 € brutto = ca. 10,21 € netto pro Stunde, 3.500 € = ca. 13,46 €, 4.500 € = ca. 16,56 €, 5.500 € = ca. 19,51 €. Brutto pro Stunde wären es 14,42 €, 20,19 €, 25,96 € und 31,73 €.
+
+Steuerklasse I, kinderlos, ohne Kirchensteuer, 2026. Keine Beratung.
+
+Quelle: Eigenrechnung nach § 32a EStG (Tarif 2026) und Sozialversicherungssätzen 2026 (DRV, GKV-Spitzenverband). Näherung: Online-Rechner weichen je nach Annahme um einige Dutzend Euro ab. Vergleich: Stiftung Warentest nennt für 4.000 € brutto 2.608,25 € netto, unsere Rechnung 2.606 €.
+
+Speicher dir das. Schick es jemandem, der seinen Stundenlohn nie ausgerechnet hat.
+Wo liegst du?
+
+#netto #brutto #gehalt #finanzen #geldtipps
+COMMENT:
+Bei 3.500 € brutto sind es ca. 13,46 € netto pro Stunde. Hast du deinen Stundenlohn schon mal ausgerechnet?

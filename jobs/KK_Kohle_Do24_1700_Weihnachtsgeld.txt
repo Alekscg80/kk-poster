@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Do24_1700_Weihnachtsgeld.mp4
+DOPPEL=1.000 € Weihnachtsgeld brutto
+LOG=KK_Meta_Log_Kohle_Do24_1700_Weihnachtsgeld.txt
+CAPTION:
+1.000 € Weihnachtsgeld brutto: Was bleibt netto? ↓
+
+Beispielrechnung (Sonderzahlung zusätzlich zum Monatsgehalt, Differenz der Jahresrechnung mit und ohne 1.000 €): bei 2.500 € Monatsbrutto ca. 577 € netto, bei 3.500 € ca. 551 €, bei 4.500 € ca. 525 €, bei 5.500 € ca. 497 €. Der Abzug liegt bei etwa 42 bis 50 Prozent.
+
+Steuerklasse I, kinderlos, ohne Kirchensteuer, 2026. Der echte Lohnsteuerabzug im Dezember kann abweichen; im Jahr nach der Steuererklärung kann es sich ausgleichen. Keine Steuerberatung.
+
+Quelle: Eigenrechnung nach § 32a EStG (Tarif 2026) und Sozialversicherungssätzen 2026 (DRV, GKV-Spitzenverband). Näherung: Online-Rechner weichen je nach Annahme um einige Dutzend Euro ab. Vergleich: Stiftung Warentest nennt für 4.000 € brutto 2.608,25 € netto, unsere Rechnung 2.606 €.
+
+Speicher dir das. Schick es jemandem, der sich auf sein Weihnachtsgeld freut.
+Wie viel bleibt bei dir?
+
+#netto #brutto #gehalt #finanzen #geldtipps
+COMMENT:
+Bei 3.500 € Monatsbrutto bleiben von 1.000 € Weihnachtsgeld ca. 551 €. Was machst du mit deinem Weihnachtsgeld?

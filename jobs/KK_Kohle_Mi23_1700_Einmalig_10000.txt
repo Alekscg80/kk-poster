@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi23_1700_Einmalig_10000.mp4
+DOPPEL=10.000 € einmal angelegt
+LOG=KK_Meta_Log_Kohle_Mi23_1700_Einmalig_10000.txt
+CAPTION:
+10.000 € einmal angelegt: Was wird daraus? ↓
+
+Beispielrechnung (einmalige Anlage, keine weiteren Einzahlungen, jährliche Verzinsung, vor Steuern und Kosten): nach 10 Jahren 13.439 € bei 3 %, 16.289 € bei 5 %, 19.672 € bei 7 %. Nach 20 Jahren 18.061 / 26.533 / 38.697 €. Nach 30 Jahren 24.273 / 43.219 / 76.123 €.
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Zinseszinsformel 10.000 € × (1 + Rendite)^Jahre).
+
+Speicher dir das. Schick es jemandem, der sein Geld nur liegen lässt.
+Wie lange würdest du warten?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+Aus 10.000 € werden nach 30 Jahren bei 5 % rund 43.219 €. Bei 3 % sind es 24.273 €, bei 7 % 76.123 €. Welche Rendite hältst du für realistisch?
