@@ -1,0 +1,15 @@
+Einmalige Aufgabe, kein Retry: Veröffentliche genau EIN Instagram-Reel für @koepfchenundkohle über die Meta-Graph-API (KEIN vidIQ) und schreibe danach sofort einen Kommentar. Von Aleksandar freigegeben (Slot {WOCHENTAG} {DATUM_DE} 17:00 Berlin). Antworte auf Deutsch. Den Token NIE ausgeben und nirgends speichern (nicht in Logs, Dateien oder Antworten). Nur das Konto @koepfchenundkohle anfassen, nie healthspan.decoded oder GrantlHunde. Keine Likes, Kommentare oder Follows auf fremden Konten.
+
+Konstanten: IG=17841426346511850, HOST=https://graph.facebook.com/v27.0, Zielzeit 16:00:00 UTC am {DATUM_ISO} (Winterzeit; im Sommer 15:00:00 UTC, per zoneinfo berechnen), JOB=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/jobs/KK_Kohle_{NAME}.txt
+
+Ablauf (bei jedem Fehler: STOPP, kein zweiter Versuch, nichts nachposten, Fehler ohne Token im Log und in der Antwort melden):
+1. Token lesen: Google-Drive-Datei-ID 163R36ZENkbszIiwuZnvbGQD3yBKgJHQ0 mit read_file_content lesen (nie per Suche). Wert nach META_TOKEN= (fehlt die Zeile: gesamter Inhalt ohne Leerzeichen/Zeilenumbrüche) in Shell-Variable T. Nie ausgeben.
+2. Job-Datei per curl -sL $JOB nach /tmp/job.txt laden. Aufbau: Zeile VIDEO=..., Zeile DOPPEL=..., Zeile LOG=..., dann nach der Zeile CAPTION: der Captiontext bis zur Zeile COMMENT:, danach der Kommentartext bis Dateiende. Mit python3 parsen: /tmp/caption.txt (ohne letzte Leerzeile), /tmp/comment.txt, Variablen VIDEO, DOPPEL, LOG. Caption und Kommentar unverändert übernehmen. Prüfe per curl -sIL $VIDEO, dass die URL HTTP 200 liefert.
+3. Konto prüfen: curl -s -H "Authorization: Bearer $T" "$HOST/$IG?fields=id,username" muss username koepfchenundkohle liefern, sonst STOPP.
+4. Doppelpost-Schutz: GET $HOST/$IG/media?fields=id,caption,timestamp&limit=10. Beginnt eine Caption mit dem DOPPEL-Text: STOPP (Reel schon online), nichts anlegen.
+5. Container anlegen: POST $HOST/$IG/media mit --data-urlencode media_type=REELS, video_url=$VIDEO, "caption@/tmp/caption.txt", share_to_feed=true, Header "Authorization: Bearer $T". Container-ID notieren.
+6. Status: GET $HOST/{container}?fields=status_code,status alle 10 s bis FINISHED (Obergrenze 4 Minuten). ERROR oder EXPIRED: STOPP.
+7. Bis zur Zielzeit warten (date -u prüfen, sleep bis zur Zielzeit; ist die Zielzeit schon mehr als 20 Minuten vorbei: STOPP), dann GENAU EINMAL POST $HOST/$IG/media_publish mit creation_id={container}. Antwort = Media-ID. Nie ein zweites Mal veröffentlichen.
+8. Sofort danach POST $HOST/{media-id}/comments mit "message@/tmp/comment.txt". Bei Fehler bis zu 3 Versuche im Abstand von 30 s, vorher per GET $HOST/{media-id}/comments prüfen, dass kein identischer Kommentar existiert.
+9. Prüfen: GET $HOST/$IG/media?fields=id,permalink,caption,timestamp&limit=3.
+10. Log ohne Token mit create_file in Google Drive (ohne Ordnerangabe) anlegen: Dateiname = Wert von LOG, Inhalt: Uhrzeit UTC, Container-ID, Media-ID, Permalink, Kommentar ja/nein, Fehlertexte. Vorher per grep sicherstellen, dass keine lange EAA…-Zeichenkette enthalten ist.
