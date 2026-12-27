@@ -1,4 +1,4 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Di29_1700_Aenderungen_2027.mp4
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Di29_1700_Aenderungen_2027_v2.mp4
 DOPPEL=Ab 1. Januar 2027: Das ändert sich beim Geld
 LOG=KK_Meta_Log_Kohle_Di29_1700_Aenderungen_2027.txt
 CAPTION:

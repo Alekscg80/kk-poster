@@ -1,4 +1,4 @@
-"""Listen-Reel (ganze Liste ab Bild 1, ruhig, 12 s, Stimme). Aufruf in engine/: REEL_FONTS=fonts python3 liste.py still|render voice.mp3 out.mp4"""
+"""Listen-Reel (ganze Liste ab Bild 1, ruhig, 14 s, Stimme). Aufruf in engine/: REEL_FONTS=fonts python3 liste.py still|render voice.mp3 out.mp4"""
 import os, sys, subprocess
 os.environ.setdefault("REEL_FONTS", "fonts")
 import numpy as np
@@ -15,7 +15,7 @@ ROWS = [
     ("Neu: Altersvorsorgedepot", "Grundzulage bis 540 € / Jahr"),
 ]
 FOOT = ["Stand 27.12.2026 · Quellen in der Caption", "Ohne Gewähr · keine Beratung"]
-DUR = 12
+DUR = 14
 
 def frame():
     bg = np.asarray(Image.fromarray(np.clip(k.bg_frame(40, 0.6), 0, 255).astype(np.uint8)).resize((k.W, k.H), Image.BICUBIC)).astype(np.float32)
@@ -47,5 +47,5 @@ if sys.argv[1] == "still":
 voice, out = sys.argv[2], sys.argv[3]
 frame().save("/tmp/liste.png")
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", "30", "-i", "/tmp/liste.png", "-i", voice,
-    "-filter_complex", "[1:a]adelay=300:all=1,apad[a]", "-map", "0:v", "-map", "[a]", "-t", str(DUR),
+    "-filter_complex", "[1:a]adelay=200:all=1,apad[a]", "-map", "0:v", "-map", "[a]", "-t", str(DUR),
     "-c:v", "libx264", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", out], check=True)
