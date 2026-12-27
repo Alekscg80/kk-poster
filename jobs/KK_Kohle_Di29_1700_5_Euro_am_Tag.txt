@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Di29_1700_5_Euro_am_Tag.mp4
+DOPPEL=5 € am Tag: Was wird daraus
+LOG=KK_Meta_Log_Kohle_Di29_1700_5_Euro_am_Tag.txt
+CAPTION:
+5 € am Tag: Was wird daraus? ↓
+
+Beispielrechnung (5 € pro Tag = 1.825 € im Jahr, als monatliche Sparrate von ca. 152,08 €, Einzahlung zum Monatsbeginn, gleichmäßige Verzinsung, vor Steuern und Kosten): nach 10 Jahren 21.260 € bei 3 %, 23.572 € bei 5 %, 26.161 € bei 7 % (18.250 € eingezahlt). Nach 20 Jahren 49.832 / 61.968 / 77.624 €. Nach 30 Jahren 88.230 / 124.510 / 178.860 € (54.750 € eingezahlt).
+
+Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+
+Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung).
+
+Speicher dir das. Schick es jemandem, der jeden Tag Kleinbeträge ausgibt.
+Was gibst du am Tag aus, ohne darüber nachzudenken?
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+5 € am Tag sind nach 30 Jahren bei 5 % rund 124.510 €, bei 54.750 € Einzahlung. Welchen Betrag gibst du täglich aus, ohne es zu merken?

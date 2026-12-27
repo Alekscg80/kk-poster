@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Fr01_1700_AVD_540.mp4
+DOPPEL=Bis zu 540 € Zulage im Jahr
+LOG=KK_Meta_Log_Kohle_Fr01_1700_AVD_540.txt
+CAPTION:
+Bis zu 540 € Zulage im Jahr: Was macht das in 30 Jahren? ↓
+
+Beispielrechnung: 150 € im Monat Eigenbeitrag (1.800 € im Jahr) bringen laut Gesetz 540 € Grundzulage im Jahr, also 45 € im Monat. Werden Eigenbeitrag und Zulage zusammen (195 € im Monat) 30 Jahre angelegt, ergibt das bei 3 % 113.127 € statt 87.021 € ohne Zulage, bei 5 % 159.646 € statt 122.805 €, bei 7 % 229.333 € statt 176.410 €.
+
+Szenarien vor Steuern und Produktkosten, keine Prognose, keine Garantie, Verluste sind möglich. Laut Bundesregierung sollen die neuen Produkte ab dem 1. Januar 2027 angeboten werden. Keine Anlage- oder Steuerberatung.
+
+Quelle: Bundesregierung, Reform der privaten Altersvorsorge (Seite vom 16.11.2026); Deutscher Bundestag (Beschluss 27.03.2026, Bundesrat 08.05.2026). Grundzulage: 50 % auf den Eigenbeitrag bis 360 € im Jahr, 25 % auf den Teil von 360 bis 1.800 €, höchstens 540 €. Berechnung: Eigenrechnung. Gesetzliche Voraussetzungen (Förderberechtigung, Vertrag), Steuern und Produktkosten sind nicht berücksichtigt.
+
+Speicher dir das. Schick es jemandem, der 2027 etwas ändern will.
+Wann startest du?
+
+#altersvorsorgedepot #altersvorsorge #rente #finanzen #geldtipps
+COMMENT:
+150 € im Monat plus 45 € Zulage: nach 30 Jahren bei 5 % rund 159.646 € statt 122.805 €. Wie viel im Monat wäre dein Startbetrag?

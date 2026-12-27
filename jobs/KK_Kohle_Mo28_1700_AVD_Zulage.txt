@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mo28_1700_AVD_Zulage.mp4
+DOPPEL=30 € im Monat gespart. Der Staat
+LOG=KK_Meta_Log_Kohle_Mo28_1700_AVD_Zulage.txt
+CAPTION:
+30 € im Monat gespart: Der Staat legt 15 € drauf. ↓
+
+Beispielrechnung Grundzulage im Altersvorsorgedepot: Bei 30 € im Monat (360 € im Jahr) sind es 180 € Zulage im Jahr, bei 50 € im Monat 240 €, bei 100 € im Monat 390 €, bei 150 € im Monat (1.800 € im Jahr) 540 €, das sind 45 € im Monat. Mehr Eigenbeitrag über 1.800 € erhöht die Zulage nicht.
+
+Laut Bundesregierung sollen die neuen Produkte ab dem 1. Januar 2027 angeboten werden. Förderberechtigung, Steuern und Produktkosten sind in der Rechnung nicht berücksichtigt. Keine Anlage- oder Steuerberatung.
+
+Quelle: Bundesregierung, Reform der privaten Altersvorsorge (Seite vom 16.11.2026); Deutscher Bundestag (Beschluss 27.03.2026, Bundesrat 08.05.2026). Grundzulage: 50 % auf den Eigenbeitrag bis 360 € im Jahr, 25 % auf den Teil von 360 bis 1.800 €, höchstens 540 €. Berechnung: Eigenrechnung. Gesetzliche Voraussetzungen (Förderberechtigung, Vertrag), Steuern und Produktkosten sind nicht berücksichtigt.
+
+Speicher dir das. Schick es jemandem, der noch nichts für die Rente tut.
+Wie viel im Monat wären für dich realistisch?
+
+#altersvorsorgedepot #altersvorsorge #rente #finanzen #geldtipps
+COMMENT:
+Bei 30 € im Monat sind es 180 € Zulage im Jahr, bei 150 € im Monat 540 €. Wie viel könntest du dir im Monat leisten?

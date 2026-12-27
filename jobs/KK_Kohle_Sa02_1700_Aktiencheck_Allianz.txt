@@ -1,0 +1,18 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Sa02_1700_Aktiencheck_Allianz.mp4
+DOPPEL=Wie viel verdient die Allianz
+LOG=KK_Meta_Log_Kohle_Sa02_1700_Aktiencheck_Allianz.txt
+CAPTION:
+Wie viel verdient die Allianz? ↓
+
+Fakten aus der Mitteilung der Allianz SE vom 26.02.2026 zum Geschäftsjahr 2025: Umsatz (Gesamtumsatz) 186,9 Mrd. €, operatives Ergebnis 17,4 Mrd. €, bereinigter Jahresüberschuss der Anteilseigner 11,1 Mrd. €. Dividendenvorschlag 17,10 € je Aktie (Vorjahr: 15,40 €). Die Dividende ist ein Vorschlag, den die Hauptversammlung beschließt.
+
+Keine Empfehlung. Der Kontoinhaber kann selbst investiert sein. Das ist keine Anlageberatung und keine Aufforderung zum Kauf oder Verkauf. Zu Kursen und Bewertung sagt dieser Beitrag nichts.
+
+Quelle: Allianz SE, Quartalsmitteilung 4Q und 12M 2025, allianz.com, 26.02.2026.
+
+Speicher dir das, wenn du Geschäftsberichte lesen willst.
+Welche Kennzahl liest du zuerst?
+
+#aktien #dividende #geschäftsbericht #finanzen #geldtipps
+COMMENT:
+Zahlen laut Allianz-Mitteilung vom 26.02.2026: operatives Ergebnis 17,4 Mrd. €, Dividendenvorschlag 17,10 € je Aktie. Keine Empfehlung. Welche Kennzahl schaust du dir in einem Geschäftsbericht zuerst an?
