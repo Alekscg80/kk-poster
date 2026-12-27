@@ -65,7 +65,7 @@ def cardZ(p):
     return (f"{p} % · 150 € IM MONAT · 30 JAHRE", [f"ohne Zulage: {de(r0(a))} €", f"mit Zulage: {de(r0(b))} €"])
 dz5 = fv(150+45, .05, 30) - fv(150, .05, 30)
 R["Fr01_1700_AVD_540"] = dict(
-  spec=[("h",[("Bis zu *540 €* Zulage im Jahr.",68)]), ("h",[("In 30 Jahren: *+"+de(r0(dz5))+" €*",72)]), ("gap",18),
+  spec=[("h",[("Bis zu *540 €* Zulage im Jahr.",68)]), ("h",[("Bei 5 % nach 30 Jahren: *+"+de(r0(dz5))+" €*",72)]), ("gap",18),
         ("kv",[cardZ(3),cardZ(5),cardZ(7)]), ("gap",6), ("src","Zulage mit angelegt · Quelle: Bundesregierung, Bundestag\nSzenarien vor Steuern und Kosten\nBeispielrechnung, keine Beratung"), ("gap",12), ("sub","Wann *startest* du?",38)],
   voice="Fr01", tempo=1.10, ph=5.9, hook="A", thema="AVD", doppel="Bis zu 540 € Zulage im Jahr",
   voicetext="Bis zu fünfhundertvierzig Euro Zulage im Jahr. Bei hundertfünfzig Euro im Monat nach dreißig Jahren rund siebenunddreißigtausend Euro mehr. Ein Szenario, keine Beratung.",
