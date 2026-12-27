@@ -1,4 +1,4 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Sa02_1700_Aktiencheck_Allianz.mp4
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Sa02_1700_Aktiencheck_Allianz_v2.mp4
 DOPPEL=Wie viel verdient die Allianz
 LOG=KK_Meta_Log_Kohle_Sa02_1700_Aktiencheck_Allianz.txt
 CAPTION:

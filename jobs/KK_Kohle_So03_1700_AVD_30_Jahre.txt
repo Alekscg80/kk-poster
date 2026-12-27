@@ -1,4 +1,4 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_So03_1700_AVD_30_Jahre.mp4
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_So03_1700_AVD_30_Jahre_v2.mp4
 DOPPEL=Wie viel zahlt der Staat in 30 Jahren
 LOG=KK_Meta_Log_Kohle_So03_1700_AVD_30_Jahre.txt
 CAPTION:

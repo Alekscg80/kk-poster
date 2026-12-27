@@ -1,4 +1,4 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mo28_1700_AVD_Zulage.mp4
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mo28_1700_AVD_Zulage_v2.mp4
 DOPPEL=30 € im Monat gespart. Der Staat
 LOG=KK_Meta_Log_Kohle_Mo28_1700_AVD_Zulage.txt
 CAPTION:

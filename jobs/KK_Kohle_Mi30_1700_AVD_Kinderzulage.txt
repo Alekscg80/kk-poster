@@ -1,4 +1,4 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi30_1700_AVD_Kinderzulage.mp4
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi30_1700_AVD_Kinderzulage_v2.mp4
 DOPPEL=Was bringt dir ein Kind im Altersvorsorgedepot
 LOG=KK_Meta_Log_Kohle_Mi30_1700_AVD_Kinderzulage.txt
 CAPTION:
