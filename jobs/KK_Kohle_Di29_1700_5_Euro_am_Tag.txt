@@ -1,18 +1,23 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Di29_1700_5_Euro_am_Tag.mp4
-DOPPEL=5 € am Tag: Was wird daraus
-LOG=KK_Meta_Log_Kohle_Di29_1700_5_Euro_am_Tag.txt
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Di29_1700_Aenderungen_2027.mp4
+DOPPEL=Ab 1. Januar 2027: Das ändert sich beim Geld
+LOG=KK_Meta_Log_Kohle_Di29_1700_Aenderungen_2027.txt
 CAPTION:
-5 € am Tag: Was wird daraus? ↓
+Ab 1. Januar 2027: Das ändert sich beim Geld ↓
 
-Beispielrechnung (5 € pro Tag = 1.825 € im Jahr, als monatliche Sparrate von ca. 152,08 €, Einzahlung zum Monatsbeginn, gleichmäßige Verzinsung, vor Steuern und Kosten): nach 10 Jahren 21.260 € bei 3 %, 23.572 € bei 5 %, 26.161 € bei 7 % (18.250 € eingezahlt). Nach 20 Jahren 49.832 / 61.968 / 77.624 €. Nach 30 Jahren 88.230 / 124.510 / 178.860 € (54.750 € eingezahlt).
+• Mindestlohn: 13,90 € → 14,60 € pro Stunde
+• Minijob-Grenze: 603 € → 633 € im Monat
+• Deutschlandticket: 63 € → 66,80 € im Monat
+• Beitragsbemessungsgrenze Rente: 8.450 € → 8.850 € brutto im Monat (bis dahin fallen Beiträge an)
+• Zuzahlung im Krankenhaus (gesetzlich versichert): 10 € → 15 € pro Tag
+• Neu: Altersvorsorgedepot mit bis zu 540 € Grundzulage im Jahr (bei 1.800 € Eigenbeitrag)
 
-Die Renditen sind Szenarien, keine Prognose und keine Garantie. Reale Erträge schwanken, Verluste sind möglich. Keine Anlageberatung.
+Noch nicht beschlossen und deshalb nicht in der Liste: höheres Kindergeld (geplant 267 €) und höherer Grundfreibetrag (geplant 12.564 €).
 
-Quelle: Eigenrechnung (Sparplan-Formel, monatliche Verzinsung).
+Quellen (Stand 27.12.2026): bundesregierung.de, Deutsche Rentenversicherung, Verkehrsministerium Bayern. Ohne Gewähr, keine Beratung.
 
-Speicher dir das. Schick es jemandem, der jeden Tag Kleinbeträge ausgibt.
-Was gibst du am Tag aus, ohne darüber nachzudenken?
+Speicher dir das. Schick es jemandem, der im Minijob arbeitet oder das Deutschlandticket nutzt.
+Welche Änderung trifft dich am meisten?
 
-#etf #sparplan #geldtipps #finanzen #altersvorsorge
+#aenderungen2027 #mindestlohn #deutschlandticket #geldtipps #finanzen
 COMMENT:
-5 € am Tag sind nach 30 Jahren bei 5 % rund 124.510 €, bei 54.750 € Einzahlung. Welchen Betrag gibst du täglich aus, ohne es zu merken?
+Mindestlohn, Minijob, Ticket, Rente, Klinik oder Vorsorgedepot: Welcher Punkt betrifft dich am meisten? Schreib ihn in die Kommentare.
