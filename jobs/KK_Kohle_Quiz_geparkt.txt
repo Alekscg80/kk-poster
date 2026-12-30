@@ -1,0 +1,20 @@
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi30_1800_Quiz.mp4
+DOPPEL=Quiz: 500.000 € mit 67
+LOG=KK_Meta_Log_Kohle_Mi30_1800_Quiz.txt
+THUMB=5000
+CAPTION:
+Quiz: 500.000 € mit 67 – welche Sparrate brauchst du? 🧠
+
+Drei Aufgaben, Stift raus:
+1️⃣ Start mit 25, 5 % p. a.: Welche Sparrate bringt dich auf 500.000 € mit 67? A: 100 €, B: 200 €, C: 300 € im Monat
+2️⃣ 200 € im Monat, 5 % p. a.: Wie viel hast du nach 30 Jahren? A: 81.492 €, B: 163.740 €, C: 297.713 €
+3️⃣ Gleicher Sparplan, aber 10 Jahre später starten: Wie viel weniger? A: 30.998 €, B: 82.248 €, C: 163.740 €
+
+Die Auflösung kommt im Video und im ersten Kommentar. Wie viele hattest du richtig? Schreib 0, 1, 2 oder 3 in die Kommentare. 👇
+
+Beispielrechnung: 5 % p. a. gleichmäßig verzinst, Einzahlung monatlich zu Monatsbeginn, vor Steuern und Kosten. Ein Szenario, keine Prognose, keine Garantie. Keine Anlageberatung.
+Quelle: Eigenrechnung (Sparplan-Formel).
+
+#etf #sparplan #geldtipps #finanzen #altersvorsorge
+COMMENT:
+Auflösung: Aufgabe 1: C, knapp. Bei Start mit 25 und 5 % p. a. brauchst du 301 € im Monat für 500.000 € mit 67. Aufgabe 2: B, 163.740 €. Aufgabe 3: B, 82.248 € weniger, wenn du 10 Jahre später startest. Wie viele hattest du richtig: 0, 1, 2 oder 3?

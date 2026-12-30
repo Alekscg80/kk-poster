@@ -1,20 +1,18 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi30_1800_Quiz.mp4
-DOPPEL=Quiz: 500.000 € mit 67
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Mi30_1700_AVD_Kinderzulage_v2.mp4
+DOPPEL=Was bringt dir ein Kind im Altersvorsorgedepot
 LOG=KK_Meta_Log_Kohle_Mi30_1800_Quiz.txt
-THUMB=5000
 CAPTION:
-Quiz: 500.000 € mit 67 – welche Sparrate brauchst du? 🧠
+Was bringt dir ein Kind im Altersvorsorgedepot? ↓
 
-Drei Aufgaben, Stift raus:
-1️⃣ Start mit 25, 5 % p. a.: Welche Sparrate bringt dich auf 500.000 € mit 67? A: 100 €, B: 200 €, C: 300 € im Monat
-2️⃣ 200 € im Monat, 5 % p. a.: Wie viel hast du nach 30 Jahren? A: 81.492 €, B: 163.740 €, C: 297.713 €
-3️⃣ Gleicher Sparplan, aber 10 Jahre später starten: Wie viel weniger? A: 30.998 €, B: 82.248 €, C: 163.740 €
+Laut Bundesregierung gibt es 300 € Kinderzulage pro Kind und Jahr, schon ab einem Sparbeitrag von 25 € im Monat. Beispielrechnung: 1 Kind 300 €, 2 Kinder 600 €, 3 Kinder 900 € Kinderzulage im Jahr, jeweils zusätzlich zur Grundzulage.
 
-Die Auflösung kommt im Video und im ersten Kommentar. Wie viele hattest du richtig? Schreib 0, 1, 2 oder 3 in die Kommentare. 👇
+Die gesetzlichen Voraussetzungen (z. B. wer als Kind zählt und wer die Zulage beantragen kann) sind hier nicht abgebildet und müssen im Gesetz bzw. beim Anbieter geprüft werden. Laut Bundesregierung sollen die neuen Produkte ab dem 1. Januar 2027 angeboten werden. Keine Anlage- oder Steuerberatung.
 
-Beispielrechnung: 5 % p. a. gleichmäßig verzinst, Einzahlung monatlich zu Monatsbeginn, vor Steuern und Kosten. Ein Szenario, keine Prognose, keine Garantie. Keine Anlageberatung.
-Quelle: Eigenrechnung (Sparplan-Formel).
+Quelle: Bundesregierung, Reform der privaten Altersvorsorge (Seite vom 16.11.2026); Deutscher Bundestag (Beschluss 27.03.2026). Rechnung: 300 € × Kinderzahl.
 
-#etf #sparplan #geldtipps #finanzen #altersvorsorge
+Speicher dir das. Schick es jemandem mit Kindern.
+Hast du Kinder?
+
+#altersvorsorgedepot #altersvorsorge #rente #finanzen #geldtipps
 COMMENT:
-Auflösung: Aufgabe 1: C, knapp. Bei Start mit 25 und 5 % p. a. brauchst du 301 € im Monat für 500.000 € mit 67. Aufgabe 2: B, 163.740 €. Aufgabe 3: B, 82.248 € weniger, wenn du 10 Jahre später startest. Wie viele hattest du richtig: 0, 1, 2 oder 3?
+Laut Bundesregierung: 300 € Kinderzulage pro Kind und Jahr, ab 25 € Sparbeitrag im Monat. Hast du die Regel schon gekannt?
