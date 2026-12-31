@@ -1,4 +1,4 @@
-VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Do31_1700_Inflation_1000_v2.mp4
+VIDEO=https://raw.githubusercontent.com/Alekscg80/kk-poster/main/videos/KK_Kohle_Do31_1700_Inflation_1000_v3.mp4
 DOPPEL=1.000 € heute: Was ist das in 20 Jahren wert
 LOG=KK_Meta_Log_Kohle_Do31_1700_Inflation_1000.txt
 CAPTION:

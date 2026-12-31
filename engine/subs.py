@@ -101,6 +101,11 @@ def wrap(toks, ids, f, dr):
     return [best[1], best[2]] if best else None
 
 BOXW, BOXH = 820, 190     # festes Feld, Rand 130 px links/rechts (rechts Platz fuer Instagram-Buttons)
+def empty_box(path):
+    img = Image.new("RGBA", (BOXW, BOXH), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, BOXW - 1, BOXH - 1], radius=40, fill=(6, 12, 28, 238), outline=GOLD + (170,), width=3)
+    img.save(path); return img
+
 def render_chunk(toks, ids, path):
     dr = ImageDraw.Draw(Image.new("L", (1, 1)))
     for fs in (58, 54, 50, 46, 42):
@@ -108,7 +113,6 @@ def render_chunk(toks, ids, path):
         if lines: break
     lh = int(fs * 1.3)
     img = Image.new("RGBA", (BOXW, BOXH), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    d.rounded_rectangle([0, 0, BOXW - 1, BOXH - 1], radius=40, fill=(6, 12, 28, 238), outline=GOLD + (170,), width=3)
     y0 = (BOXH - lh * len(lines)) / 2 + (lh - fs) / 2 - fs * 0.06
     for r, l in enumerate(lines):
         txt = " ".join(toks[k] for k in l); x = (BOXW - dr.textlength(txt, font=f)) / 2; y = y0 + r * lh
@@ -129,10 +133,13 @@ def build(video, name, out, stills=False):
         p = f"out/sub/{name}_{i}.png"; bw, bh, fs_ = render_chunk(toks, ids, p)
         items.append((p, max(0, a), b, bw, bh, " ".join(toks[k] for k in ids)))
         print(f"{max(0,a):6.2f}-{b:6.2f}  {items[-1][5]}")
-    inp = ["-i", video]; fl = []; last = "0:v"
+    emp = "out/sub/empty_box.png"; empty_box(emp)
+    X = (W - BOXW) // 2; Y = CY - BOXH // 2
+    inp = ["-i", video, "-i", emp]; fl = []
+    fl.append(f"[0:v][1:v]overlay=x={X}:y={Y}[b0]"); last = "b0"          # Feld: immer sichtbar, erstes bis letztes Bild
     for i, (p, a, b, bw, bh, _) in enumerate(items):
         inp += ["-i", p]
-        fl.append(f"[{last}][{i+1}:v]overlay=x={(W-bw)//2}:y={CY-bh//2}:enable='between(t,{a:.3f},{b:.3f})'[v{i}]"); last = f"v{i}"
+        fl.append(f"[{last}][{i+2}:v]overlay=x={X}:y={Y}:enable='between(t,{a:.3f},{b:.3f})'[v{i}]"); last = f"v{i}"
     subprocess.check_call(["ffmpeg", "-y", "-v", "error"] + inp + ["-filter_complex", ";".join(fl), "-map", f"[{last}]", "-map", "0:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out])
     return items
 
