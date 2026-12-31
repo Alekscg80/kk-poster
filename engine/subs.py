@@ -8,8 +8,8 @@ import subs_texts as ST
 W, H = 1080, 1920
 FD = os.environ.get("REEL_FONTS", "fonts")
 FS = 56; CREAM = (247, 242, 232); GOLD = (243, 176, 50)
-CY = 1540          # Mitte des Untertitelblocks
-MAXW = 900
+CY = 1335          # Mitte des Feldes (Oberkante 1240, Unterkante 1430)
+MAXW = 748
 BRK = {"und", "in", "bei", "nach", "sogar", "ohne", "rund"}
 
 def vgroups(s): return max(1, len(re.findall(r"[aeiouyäöü]+", s.lower())))
@@ -82,40 +82,40 @@ def chunks(toks, times):
     for k, t in enumerate(toks):
         cur.append(k)
         nxt = toks[k + 1] if k + 1 < len(toks) else None
-        end = strength(t) == 3 or (strength(t) >= 1 and clen(cur) >= 24) or clen(cur) >= 40
-        if nxt and clen(cur) + 1 + len(nxt) > 46: end = True
-        if nxt in BRK and clen(cur) >= 18 and rest(k) > 46: end = True
-        if nxt in ("\u20ac", "%", "Mrd."): end = False
+        end = strength(t) == 3 or (strength(t) >= 1 and clen(cur) >= 22) or clen(cur) >= 36
+        if nxt and clen(cur) + 1 + len(nxt) > 42: end = True
+        if nxt in BRK and clen(cur) >= 18 and rest(k) > 42: end = True
+        if nxt and nxt.rstrip(",.:;?!") in ("\u20ac", "%", "Mrd"): end = False
         if end or nxt is None: out.append(cur); cur = []
     return out
 
-def font(): return ImageFont.truetype(f"{FD}/Poppins-Bold.ttf", FS)
+def fontsz(n): return ImageFont.truetype(f"{FD}/Poppins-Bold.ttf", n)
 def wrap(toks, ids, f, dr):
-    if dr.textlength(" ".join(toks[k] for k in ids), font=f) <= MAXW: return [ids]
+    full = " ".join(toks[k] for k in ids)
+    if dr.textlength(full, font=f) <= MAXW: return [ids]
     best = None
-    for cut in range(0, len(ids) + 1):
+    for cut in range(1, len(ids)):
         l1, l2 = ids[:cut], ids[cut:]
-        w1 = dr.textlength(" ".join(toks[k] for k in l1), font=f) if l1 else 0
-        w2 = dr.textlength(" ".join(toks[k] for k in l2), font=f) if l2 else 0
-        if max(w1, w2) <= MAXW and (best is None or max(w1, w2) < best[0] - 1) and (cut > 0 or len(l1) == 0):
-            if l1 and l2 or (not l2 or not l1):
-                best = (max(w1, w2), l1, l2)
-    if best is None: best = (0, ids[:len(ids) // 2], ids[len(ids) // 2:])
-    return [l for l in (best[1], best[2]) if l]
+        w1 = dr.textlength(" ".join(toks[k] for k in l1), font=f); w2 = dr.textlength(" ".join(toks[k] for k in l2), font=f)
+        if max(w1, w2) <= MAXW and (best is None or max(w1, w2) < best[0]): best = (max(w1, w2), l1, l2)
+    return [best[1], best[2]] if best else None
 
+BOXW, BOXH = 820, 190     # festes Feld, Rand 130 px links/rechts (rechts Platz fuer Instagram-Buttons)
 def render_chunk(toks, ids, path):
-    f = font(); dr = ImageDraw.Draw(Image.new("L", (1, 1)))
-    lines = wrap(toks, ids, f, dr)
-    lh = int(FS * 1.32); pw = max(dr.textlength(" ".join(toks[k] for k in l), font=f) for l in lines)
-    bw, bh = int(pw + 84), int(lh * len(lines) + 40)
-    img = Image.new("RGBA", (bw, bh), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    d.rounded_rectangle([0, 0, bw - 1, bh - 1], radius=34, fill=(8, 14, 30, 178), outline=GOLD + (95,), width=2)
+    dr = ImageDraw.Draw(Image.new("L", (1, 1)))
+    for fs in (58, 54, 50, 46, 42):
+        f = fontsz(fs); lines = wrap(toks, ids, f, dr)
+        if lines: break
+    lh = int(fs * 1.3)
+    img = Image.new("RGBA", (BOXW, BOXH), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, BOXW - 1, BOXH - 1], radius=40, fill=(6, 12, 28, 238), outline=GOLD + (170,), width=3)
+    y0 = (BOXH - lh * len(lines)) / 2 + (lh - fs) / 2 - fs * 0.06
     for r, l in enumerate(lines):
-        txt = " ".join(toks[k] for k in l); x = (bw - dr.textlength(txt, font=f)) / 2; y = 20 + r * lh
+        txt = " ".join(toks[k] for k in l); x = (BOXW - dr.textlength(txt, font=f)) / 2; y = y0 + r * lh
         for k in l:
             d.text((x, y), toks[k], font=f, fill=GOLD if key(toks[k]) else CREAM)
             x += dr.textlength(toks[k] + " ", font=f)
-    img.save(path); return bw, bh
+    img.save(path); return BOXW, BOXH, fs
 
 def build(video, name, out, stills=False):
     toks = ST.TEXTS[name].split()
@@ -126,7 +126,7 @@ def build(video, name, out, stills=False):
     for i, ids in enumerate(ch):
         a = times[ids[0]][0] - 0.06; b = times[ids[-1]][1] + 0.22
         if i + 1 < len(ch): b = min(b, times[ch[i + 1][0]][0] - 0.04)
-        p = f"out/sub/{name}_{i}.png"; bw, bh = render_chunk(toks, ids, p)
+        p = f"out/sub/{name}_{i}.png"; bw, bh, fs_ = render_chunk(toks, ids, p)
         items.append((p, max(0, a), b, bw, bh, " ".join(toks[k] for k in ids)))
         print(f"{max(0,a):6.2f}-{b:6.2f}  {items[-1][5]}")
     inp = ["-i", video]; fl = []; last = "0:v"

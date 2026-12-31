@@ -51,7 +51,7 @@ R["Mi30_1700_AVD_Kinderzulage"] = dict(
   comment="Laut Bundesregierung: 300 € Kinderzulage pro Kind und Jahr, ab 25 € Sparbeitrag im Monat. Hast du die Regel schon gekannt?")
 # ---------- Do31: Inflation (Hook A, nicht AVD) ----------
 def inf(r, y): return 1000/(1+r)**y
-def cardI(y): return (f"NACH {y} JAHREN", [f"2 % Inflation: {de(r0(inf(.02,y)))} €", f"3 % Inflation: {de(r0(inf(.03,y)))} €"])
+def cardI(y): return (f"NACH {y} JAHREN", [f"2 % Inflation: *{de(r0(inf(.02,y)))} €* · 3 %: *{de(r0(inf(.03,y)))} €*"])
 R["Do31_1700_Inflation_1000"] = dict(
   spec=[("h",[("1.000 € heute.",76)]), ("h",[("In 20 Jahren *"+de(r0(inf(.02,20)))+" €* wert.",72)]), ("gap",22),
         ("kv",[cardI(10),cardI(20),cardI(30)]), ("gap",6), ("src","Kaufkraft heutiger 1.000 € bei gleichbleibender Inflation\nSzenarien, keine Prognose · Eigenrechnung\nBeispielrechnung, keine Beratung"), ("gap",12), ("sub","Was *machst* du daraus?",38)],
@@ -62,7 +62,7 @@ R["Do31_1700_Inflation_1000"] = dict(
 # ---------- Fr01: AVD 540 und 30 Jahre (Hook A) ----------
 def cardZ(p):
     a = fv(150, p/100, 30); b = fv(150+zul(1800)/12, p/100, 30)
-    return (f"{p} % · 150 € IM MONAT · 30 JAHRE", [f"ohne Zulage: {de(r0(a))} €", f"mit Zulage: {de(r0(b))} €"])
+    return (f"{p} % · 150 € IM MONAT · 30 JAHRE", [f"ohne: {de(r0(a))} € · mit Zulage: *{de(r0(b))} €*"])
 dz5 = fv(150+45, .05, 30) - fv(150, .05, 30)
 R["Fr01_1700_AVD_540"] = dict(
   spec=[("h",[("Bis zu *540 €* Zulage im Jahr.",68)]), ("h",[("Bei 5 % nach 30 Jahren: *+"+de(r0(dz5))+" €*",72)]), ("gap",18),
@@ -74,7 +74,7 @@ R["Fr01_1700_AVD_540"] = dict(
 # ---------- Sa02: Aktien-Check Allianz (Hook B, Explorations-Slot) ----------
 R["Sa02_1700_Aktiencheck_Allianz"] = dict(
   spec=[("h",[("Wie viel *verdient*",74)]), ("h",[("die Allianz?",74)]), ("gap",24),
-        ("list",[("dot","Umsatz 2025: 186,9 Mrd. €"),("dot","Operatives Ergebnis: 17,4 Mrd. €"),("dot","Bereinigter Überschuss: 11,1 Mrd. €"),("dot","Dividende je Aktie: 17,10 €")],38,92), ("gap",10),
+        ("list",[("dot","Umsatz 2025: *186,9 Mrd. €*"),("dot","Operatives Ergebnis: *17,4 Mrd. €*"),("dot","Bereinigter Überschuss: *11,1 Mrd. €*"),("dot","Dividende je Aktie: *17,10 €*")],38,92), ("gap",10),
         ("src","Allianz SE, Mitteilung vom 26.02.2026 · Geschäftsjahr 2025\nDividende: Vorschlag (2024: 15,40 €)\nKeine Empfehlung · Kontoinhaber kann selbst investiert sein"), ("gap",12), ("sub","Kennst du die *Zahlen*?",38)],
   voice="Sa02", ph=0.9, hook="B", thema="Aktien-Check", doppel="Wie viel verdient die Allianz",
   voicetext="Wie viel verdient die Allianz? Operatives Ergebnis siebzehn Komma vier Milliarden Euro, Dividendenvorschlag siebzehn Euro zehn je Aktie. Keine Empfehlung.",
@@ -83,7 +83,7 @@ R["Sa02_1700_Aktiencheck_Allianz"] = dict(
 # ---------- So03: AVD Zulage 30 Jahre (Hook B) ----------
 R["So03_1700_AVD_30_Jahre"] = dict(
   spec=[("h",[("Wie viel zahlt der Staat",70)]), ("h",[("in *30 Jahren* dazu?",74)]), ("gap",24),
-        ("list",[("dot", f"{m} € im Monat: {de(r0(zul(12*m))*30)} €") for m in mm],40,92), ("gap",10),
+        ("list",[("dot", f"{m} € im Monat: *{de(r0(zul(12*m))*30)} €*") for m in mm],40,92), ("gap",10),
         ("src","Summe Grundzulage über 30 Jahre, ohne Zinsen, Regel unverändert\n"+QAVD+"\nBeispielrechnung, keine Beratung"), ("gap",12), ("sub","Was *machst* du daraus?",38)],
   voice="So03", ph=2.0, hook="B", thema="AVD", doppel="Wie viel zahlt der Staat in 30 Jahren",
   voicetext="Wie viel zahlt der Staat in dreißig Jahren dazu? Bis zu sechzehntausendzweihundert Euro, ohne Zinsen. Beispielrechnung, keine Beratung.",

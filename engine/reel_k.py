@@ -18,7 +18,8 @@ BRAND = dict(
 )
 W, H, FPS, DUR = 1080, 1920, 30, 12
 N = FPS * DUR
-X0, X1, TOP, BOT = 90, 990, 392, 1452          # Inhaltsbreite und sichere Zone (nichts unter y=1470)
+X0, X1 = 90, 990
+TOP, BOT = int(os.environ.get('REEL_TOP', 392)), int(os.environ.get('REEL_BOT', 1452))   # Inhaltszone; mit Untertitelfeld REEL_TOP=380 REEL_BOT=1215
 FD = os.environ.get("REEL_FONTS", "fonts")
 MD = os.environ.get("REEL_MUSIK", "musik")
 CRF = os.environ.get("CRF", "17")
@@ -190,7 +191,7 @@ class Layout:
                 rich(dt, el[1], f, y + f.size * 0.62); y += int(f.size * 1.45)
             elif k == "src":
                 for ln in el[1].split("\n"):
-                    f = fit(ln, "Medium", 26, 900)
+                    f = fit(ln, "Medium", 26, 820)
                     if dt is not None: dt.text((W / 2, y + 18), ln, font=f, fill=MUT, anchor="mm")
                     y += 36
             elif k == "send":
